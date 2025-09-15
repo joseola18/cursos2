@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OLA TRADING - Cursos</title>
+  <style>
+    :root{
+      --bg:#000000;
+      --card:#0b0b0b;
+      --text:#e6e6e6;
+      --accent:#ffd400; /* amarillo */
+      --muted:#9a9a9a;
+      --radius:12px;
+      --maxwidth:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg) 0%, #060606 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px 18px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxwidth);
+    }
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:22px;
+    }
+    .brand{
+      display:flex;align-items:center;gap:14px;
+    }
+    .logo{
+      width:54px;height:54px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ffb400);display:flex;align-items:center;justify-content:center;font-weight:700;color:#111
+    }
+    h1{font-size:22px;margin:0}
+    p.lead{color:var(--muted);margin:0;font-size:13px}
+
+    nav .btn{
+      background:var(--accent);
+      color:#0a0a0a;
+      border:none;padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.5);
+    }
+    nav .btn.secondary{background:transparent;color:var(--accent);border:1px solid rgba(255,212,0,0.12)}
+
+    .grid{
+      display:grid;grid-template-columns:1fr;gap:18px;
+    }
+    @media(min-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+
+    .card{
+      background:linear-gradient(180deg,var(--card),#070707);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .card h2{margin:0 0 8px 0;font-size:18px}
+    .card p.subtitle{color:var(--muted);margin:0 0 12px 0;font-size:13px}
+
+    /* details / accordion */
+    details{background:transparent;border-radius:10px;padding:10px;margin-bottom:10px}
+    summary{
+      list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:12px;border-radius:10px;background:linear-gradient(90deg, rgba(255,255,255,0.01), transparent);border:1px solid rgba(255,255,255,0.02);
+    }
+    summary::-webkit-details-marker{display:none}
+    .q{font-weight:600}
+    .chev{opacity:0.7}
+    details[open] summary{box-shadow:0 8px 24px rgba(0,0,0,0.6);}
+    .answer{padding:12px 12px 4px 12px;color:var(--muted);font-size:14px;line-height:1.5}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* small helper */
+    .tag{display:inline-block;background:rgba(255,212,0,0.08);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:700;font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">OLA</div>
+        <div>
+          <h1>CURSOS - OLA TRADING</h1>
+          <p class="lead">Sección profesional de formación. Fondo negro y botones amarillos.</p>
+        </div>
+      </div>
+      <nav>
+        <button class="btn">SOPORTE</button>
+      </nav>
+    </header>
+
+    <main class="grid">
+      <!-- CURSO BÁSICO -->
+      <section class="card" aria-labelledby="basico">
+        <h2 id="basico">CURSO BÁSICO <span style="margin-left:8px" class="tag">Principiante</span></h2>
+        <p class="subtitle">Temario esencial para empezar en trading — preguntas frecuentes con definiciones breves.</p>
+
+        <details>
+          <summary><span class="q">¿Qué es el trading?</span> <span class="chev">▶</span></summary>
+          <div class="answer">El trading es la compra y venta de activos financieros (acciones, divisas, criptomonedas, commodities) buscando obtener beneficio por la variación de su precio.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Para qué sirve?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Permite a individuos e instituciones invertir o especular para aumentar capital, cubrir riesgos o obtener ingresos mediante operaciones en mercados.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Desde cuándo existe?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Versiones de trading existen desde hace siglos (mercados de acciones y commodities). El trading moderno se aceleró con bolsas organizadas en los siglos XVIII-XIX y la digitalización en el siglo XX.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un análisis técnico?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Método que estudia datos de precio y volumen pasados (gráficos, indicadores) para prever movimientos futuros sin entrar al análisis fundamental del activo.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es una estructura de mercado?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Patrones y niveles en el precio que muestran cómo se comportan compradores y vendedores: tendencias, soportes, resistencias y rangos.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué son las tendencias?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Dirección general del precio: alcista (sube), bajista (baja) o lateral (sin tendencia clara).</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué son los pares?</span> <span class="chev">▶</span></summary>
+          <div class="answer">En forex y criptos, un par es la relación de precio entre dos activos (por ejemplo EUR/USD o BTC/USDT). Representa cuánto vale la primera unidad del par en la segunda divisa.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué tipo de pares existen y cuál es más económico?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Pares mayores (majors) —muy líquidos—, pares menores (minors) y exóticos. Los majors suelen tener spreads más bajos y por ello son más económicos para tradear.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es una temporalidad?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Intervalo de tiempo de un gráfico (1m, 5m, 1h, diario). Determina la duración de velas y la perspectiva temporal del análisis.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un mercado?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Lugar (físico o digital) donde se compran y venden activos: bolsas, plataformas de forex, exchanges de criptomonedas.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un broker?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Intermediario que permite acceder a mercados, ejecutar órdenes y ofrecer servicios (plataformas, apalancamiento, atención). Debe estar regulado para mayor seguridad.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué son los lotajes?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Tamaño estándar de una operación (lote). En forex, 1 lote estándar son 100.000 unidades; hay mini y micro lotes para operar con menor capital.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es MetaTrader 5?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Plataforma de trading popular que permite graficar, automatizar estrategias (EA), ejecutar órdenes y usar indicadores técnicos.</div>
+        </details>
+
+      </section>
+
+      <!-- CURSO AVANZADO -->
+      <section class="card" aria-labelledby="avanzado">
+        <h2 id="avanzado">CURSO AVANZADO <span style="margin-left:8px" class="tag">Intermedio / Avanzado</span></h2>
+        <p class="subtitle">Conceptos y herramientas avanzadas para traders con experiencia.</p>
+
+        <details>
+          <summary><span class="q">¿Qué es un cierre de ciclo?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Se refiere a la finalización de una fase de movimiento del precio (por ejemplo un swing) y puede indicar reversión o continuación dependiendo del contexto.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un apalancamiento?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Uso de fondos prestados para aumentar la exposición. Aumenta ganancias y pérdidas; hay que gestionarlo con riesgo controlado.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es Deriv o Weltrade?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Deriv y Weltrade son plataformas/brokers que ofrecen acceso a mercados con distintas condiciones, activos e instrumentos. Importante verificar regulación y condiciones.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es HIGH y LONG?</span> <span class="chev">▶</span></summary>
+          <div class="answer">HIGH (alto) refiere al precio más alto; LONG significa posición compradora (apostar a que el precio suba).</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es Buy y Sell?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Buy = comprar (ir largo). Sell = vender (ir corto o cerrar una posición larga).</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un Stop Loss y Take Profit?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Órdenes automáticas para limitar pérdidas (Stop Loss) y asegurar ganancias (Take Profit) en niveles predefinidos.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es copytrading?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Herramienta que permite replicar automáticamente las operaciones de traders experimentados en tu cuenta.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué impacta el mundo del trading en la política global?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Movimientos de mercados, sanciones, decisiones monetarias y crisis financieras influyen en políticas públicas, regulación y la economía real.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué son las noticias fundamentales?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Eventos económicos y políticos (PIB, tasa de interés, empleo) que afectan valoración de activos y volatilidad del mercado.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un mercado consolidado?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Periodo en el que el precio se mueve lateralmente dentro de un rango, sin tendencia clara.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es Bitcoin y el oro?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Activos de reserva de valor: Bitcoin es una criptomoneda descentralizada; el oro es un commodity tradicionalmente usado como refugio en tiempos de incertidumbre.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es una volatilidad?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Medida de la amplitud de los movimientos de precio. Alta volatilidad = grandes oscilaciones; baja volatilidad = mov. suaves.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un Fibonacci?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Herramienta técnica que usa proporciones derivadas de la secuencia de Fibonacci para identificar posibles retrocesos y objetivos de precio.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es una EMA?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Exponential Moving Average: media móvil que da mayor peso a precios recientes. Se usa para identificar tendencia y señales de cruce.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Cómo aplicar las alarmas?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Configura alertas en la plataforma (precio, indicadores, noticias) para ser notificado cuando se cumplen condiciones que planeaste.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Cómo aplicar copytrading básico?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Elegir un proveedor con historial verificable, ajustar tamaño de copia, gestionar riesgo y diversificar entre varios proveedores.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es una cuenta demo y real?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Demo: dinero virtual para practicar. Real: operaciones con dinero real y riesgo económico real.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un calendario económico?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Agenda de eventos económicos y noticias que pueden mover mercados (fechas y horas con impacto esperado).</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es scalping?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Estrategia de trading que busca muchas operaciones rápidas con ganancias pequeñas por trade, aprovechando micro-movimientos.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es una estrategia?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Conjunto de reglas para entrar, gestionar y salir de operaciones basadas en análisis técnico, fundamental o ambos.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué libro es "El análisis técnico de los mercados financieros"?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Obra clásica de John J. Murphy que explica herramientas y conceptos del análisis técnico; muy recomendado para traders.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es la educación financiera?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Conjunto de conocimientos para administrar finanzas personales, invertir, ahorrar y entender productos financieros.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Por qué es tan importante la psicología?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Porque el control emocional, la disciplina y la gestión del riesgo determinan si un trader puede aplicar su plan consistentemente y evitar errores costosos.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es el interés compuesto?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Reinversión de ganancias para que los rendimientos generen a su vez nuevos rendimientos; potente efecto de crecimiento a largo plazo.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es backtesting?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Probar una estrategia sobre datos históricos para evaluar su desempeño antes de aplicarla en real.</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Qué es un contrato en el trading?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Instrumento legal/financiero que define condiciones de una operación (contratos por diferencia - CFD, futuros, opciones, etc.).</div>
+        </details>
+
+        <details>
+          <summary><span class="q">¿Cuáles son las noticias más impactantes que ocurrieron en el trading?</span> <span class="chev">▶</span></summary>
+          <div class="answer">Ejemplos: crisis financieras (2008), quiebras de grandes instituciones, halving de Bitcoin y grandes regulaciones o sanciones que movieron mercados globales.</div>
+        </details>
+
+      </section>
+    </main>
+
+    <footer>
+      Página creada por OLA TRADING · Diseño profesional, CURSOS ONLINE. <br />
+      Todos los derechos reservados en OLA TRADING , solicite los terminos y condiciones de la empresa atravez de la CNV DE ARGENTINA . BUENOS AIRES , OLIVO . ARGENTINA .
+    </footer>
+  </div>
+</body>
+</html>
